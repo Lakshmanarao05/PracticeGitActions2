@@ -1,0 +1,10 @@
+<testsuites id="" name="" tests="3" failures="0" skipped="0" errors="0" time="44.69282700000001">
+<testsuite name="reporter.spec.ts" timestamp="2026-05-21T18:30:57.060Z" hostname="Microsoft Edge" tests="3" failures="0" skipped="0" time="75.63" errors="0">
+<testcase name="verify logo test" classname="reporter.spec.ts" time="23.652">
+</testcase>
+<testcase name="verify title test" classname="reporter.spec.ts" time="24.038">
+</testcase>
+<testcase name="verify search test" classname="reporter.spec.ts" time="27.94">
+</testcase>
+</testsuite>
+</testsuites>

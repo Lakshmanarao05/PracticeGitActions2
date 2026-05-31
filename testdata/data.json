@@ -1,0 +1,22 @@
+[
+    {
+        "email":"lakshmanarao0506@gmail.com",
+        "password":"Lakshmanarao@05",
+        "validity":"valid"
+    },
+    {
+       "email":"vanisri@gmail.com",
+        "password":"Vani@123",
+        "validity":"invalid" 
+    },
+    {
+        "email":"likhith@gmail.com",
+        "password":"Likhith@3223",
+        "validity":"invalid" 
+    },
+    {
+        "email":"",
+        "password":"",
+        "validity":"invalid"
+    }
+]
